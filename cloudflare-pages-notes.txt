@@ -1,0 +1,7 @@
+Cloudflare Pages deployment:
+Build command: npm run build
+Build output directory: dist
+Root directory: /
+
+Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY as Pages environment variables.
+Use the Supabase publishable key only in the browser. Keep all secret keys server-side.
